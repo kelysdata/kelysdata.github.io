@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Data analytics portfolio of Kelys Alvarez Torres, featuring SQL and Power BI projects.">
+  <meta name="description" content="Data analytics portfolio of Kelys Alvarez Torres, featuring SQL, Excel, Python skills and Power BI projects.">
   <meta name="theme-color" content="#f6f7fb">
   <title>Kelys Alvarez Torres | Data Analytics Portfolio</title>
   <style>
@@ -50,7 +50,7 @@
       color: #fff;
     }
     .portrait span { font: 400 clamp(4.5rem, 9vw, 8.5rem)/1 Georgia, serif; letter-spacing: -.08em; padding-right: .08em; }
-    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 43%; }
     .role { color: var(--blue); font-size: .93rem; font-weight: 750; margin: 0 0 1rem; }
     h1, h2, h3 { line-height: 1.12; }
     h1 { font: 400 clamp(2.75rem, 6vw, 5.7rem)/1.03 Georgia, serif; letter-spacing: -.045em; margin: 0 0 1.25rem; }
@@ -79,6 +79,8 @@
     .card > a:last-child { margin-top: auto; font-weight: 700; }
     .preview { display: block; width: 100%; margin: .2rem 0 1rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--paper); overflow: hidden; }
     .preview img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1rem; }
+    .tag { background: #e7edf8; color: var(--blue); border-radius: .3rem; padding: .2rem .55rem; font-size: .82rem; font-weight: 650; }
     .panel { max-width: 46rem; }
     .panel p:last-child { margin-bottom: 0; }
     .panel h3:not(:first-child) { margin-top: 1.5rem; }
@@ -113,6 +115,7 @@
       <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
         <a href="#resume">Résumé</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -123,14 +126,15 @@
     <section class="view home" id="home" aria-labelledby="home-title">
       <div class="portrait">
         <span aria-hidden="true">KA</span>
-        <!-- Add your own portrait here, above the initials, once selected. -->
+        <img src="profile.jpeg" alt="Portrait of Kelys Alvarez Torres" onerror="this.hidden=true">
       </div>
       <div>
-        <p class="role">Data Analytics · SQL, Excel &amp; Power BI</p>
+        <p class="role">Data Analytics · SQL, Python, Excel &amp; Power BI</p>
         <h1 id="home-title" tabindex="-1">Hi, I’m Kelys.</h1>
         <p class="copy">I started my career in law and public administration in Cuba. I reviewed official records for accuracy and compliance in civil registration, then worked as an attorney, where I reviewed case files, weighed evidence, and explained what it meant for the people involved. Both roles taught me how much a decision depends on the quality of the information behind it.</p>
-        <p class="copy">That experience shapes the way I approach data analytics today. I’m pursuing a B.S. in Data Analytics at Western Governors University and use SQL, Excel, and Power BI to investigate practical questions. In my projects, I’ve examined how often flights leave DFW late, which support tickets take the longest to resolve, and why product categories with similar sales can deliver very different profits.</p>
+        <p class="copy">That experience shapes the way I approach data analytics today. I’m pursuing a B.S. in Data Analytics at Western Governors University and use SQL, Excel, and Power BI to investigate practical questions. I am also developing my Python and PostgreSQL skills. In my projects, I’ve examined how often flights leave DFW late, which support tickets take the longest to resolve, and why product categories with similar sales can deliver very different profits.</p>
         <p class="copy">What I enjoy most is turning those findings into something people can use. I start with a question, check how the data was collected and what it can support, and explain the result in plain language.</p>
+        <div class="actions"><a class="button primary" href="#projects">View my projects</a><a class="button" href="#skills">Technical skills</a></div>
       </div>
     </section>
 
@@ -139,6 +143,7 @@
       <div class="projects">
         <article class="card">
           <h3>DFW Flight Delays 2025</h3>
+          <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span></div>
           <a class="preview" href="https://github.com/kelysdata/dfw-flight-delays-2025/blob/main/dashboard.png" aria-label="Open the full-size DFW Flight Delays dashboard">
             <img src="https://raw.githubusercontent.com/kelysdata/dfw-flight-delays-2025/main/dashboard.png" alt="Power BI dashboard showing monthly flight delays, cancellations, and the destinations with the highest departure delay rates.">
           </a>
@@ -148,6 +153,7 @@
         </article>
         <article class="card">
           <h3>IT Service Desk Dashboard</h3>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Analysis</span><span class="tag">KPI Reporting</span></div>
           <a class="preview" href="https://raw.githubusercontent.com/kelysdata/it-service-desk-dashboard/HEAD/IT_Service_Desk_Dashboard.png" aria-label="Open the full-size IT Service Desk dashboard">
             <img src="https://raw.githubusercontent.com/kelysdata/it-service-desk-dashboard/HEAD/IT_Service_Desk_Dashboard.png" alt="Power BI dashboard showing ticket volume, status, and average resolution time by category.">
           </a>
@@ -157,6 +163,7 @@
         </article>
         <article class="card">
           <h3>Superstore Sales Dashboard</h3>
+          <div class="tags"><span class="tag">Power BI</span><span class="tag">Sales Analysis</span><span class="tag">Profitability Analysis</span></div>
           <a class="preview" href="https://raw.githubusercontent.com/kelysdata/superstore-sales-dashboard/HEAD/Superstore_Sales_Dashboard_Portafolio.png" aria-label="Open the full-size Superstore Sales dashboard">
             <img src="https://raw.githubusercontent.com/kelysdata/superstore-sales-dashboard/HEAD/Superstore_Sales_Dashboard_Portafolio.png" alt="Power BI dashboard showing Superstore sales by category, region, and customer segment, plus profit by category.">
           </a>
@@ -164,6 +171,20 @@
           <p><strong>Technology and Furniture had similar sales</strong>, but Technology generated about $145,000 in profit compared with about $18,000 for Furniture.</p>
           <a href="https://github.com/kelysdata/superstore-sales-dashboard">View project on GitHub</a>
         </article>
+      </div>
+    </section>
+
+    <section class="view" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" tabindex="-1">Technical Skills</h2>
+      <div class="panel">
+        <h3>Data Analysis &amp; Reporting</h3>
+        <p>Microsoft Excel, Power BI, Power Query, DAX, data visualization, KPI reporting.</p>
+        <h3>Databases &amp; Programming</h3>
+        <p>SQL, relational databases, SQLite, Python and PostgreSQL (continued learning).</p>
+        <h3>Data Quality</h3>
+        <p>Data cleaning, validation, transformation, records management and attention to detail.</p>
+        <h3>Tools</h3>
+        <p>Git, GitHub and Visual Studio Code.</p>
       </div>
     </section>
 
@@ -181,7 +202,10 @@
       <h2 id="contact-title" tabindex="-1">Contact</h2>
       <div class="panel">
         <p>For questions about my projects or opportunities in data analytics, you can send me a message on LinkedIn.</p>
-        <a class="button primary" href="https://www.linkedin.com/in/kelysalvarez/">Find me on LinkedIn</a>
+        <div class="actions">
+          <a class="button primary" href="https://www.linkedin.com/in/kelysalvarez/">Find me on LinkedIn</a>
+          <a class="button" href="https://github.com/kelysdata">View my GitHub</a>
+        </div>
       </div>
     </section>
   </main>
